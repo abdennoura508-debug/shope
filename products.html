@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المنتجات | حاجيفات</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">حاجيفات<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="القائمة">☰</button>
+    <nav id="mainNav">
+      <a href="index.html">الرئيسية</a>
+      <a class="active" href="products.html">المنتجات</a>
+      <a href="offers.html">العروض</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">اتصل بنا</a>
+    </nav>
+    <a class="cart-link" href="cart.html">السلة <span id="cartCount">0</span></a>
+  </header>
+
+  <main class="section page-content">
+    <p class="eyebrow">كل ما يناسب أناقتك</p>
+    <h1>منتجاتنا</h1>
+
+    <div class="filters">
+      <button class="filter active" data-category="الكل">الكل</button>
+      <button class="filter" data-category="ملابس">ملابس</button>
+      <button class="filter" data-category="أحذية">أحذية</button>
+      <button class="filter" data-category="بدلات">بدلات</button>
+      <button class="filter" data-category="إكسسوارات">إكسسوارات</button>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="footer-logo" href="index.html">حاجيفات<span>.</span></a>
+      <p>ملابس رجالية راقية في الأغواط.</p>
+    </div>
+    <div>
+      <a href="products.html">المنتجات</a>
+      <a href="offers.html">العروض</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">اتصل بنا</a>
+      <a class="admin-link" href="admin-login.html">دخول الإدارة</a>
+    </div>
+    <p class="copyright">© 2026 حاجيفات. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
